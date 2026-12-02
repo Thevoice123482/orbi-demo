@@ -47,6 +47,8 @@ input[aria-invalid=true] { border-color: var(--danger); }
 .filters { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.25rem; }
 .filters [aria-pressed=true] { background: var(--ink); color: #fff; border-color: var(--ink); }
 #empty-list { margin-top: 1rem; }
+#clear-completed { margin-top: .75rem; }
+#clear-completed:disabled { border-color: var(--border); color: var(--ink-muted); background: var(--surface-raised); cursor: not-allowed; }
 #app-status { min-height: 1.6em; margin-bottom: 0; }
 footer { margin: 1.25rem 0; font-size: .9rem; }
 [hidden] { display: none !important; }
